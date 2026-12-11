@@ -55,6 +55,18 @@
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 </p>
 
+
+
+## 📊 GitHub Stats
+
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuragshukla18&show_icons=true&theme=tokyonight)
+
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anuragshukla18&layout=compact&theme=tokyonight)
+
+
 ## 🤝 Connect With Me
 
 <p>
