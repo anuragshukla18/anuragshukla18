@@ -1,16 +1,66 @@
-## Hi there 👋
 
-<!--
-**anuragshukla18/anuragshukla18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Anurag Shukla</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Full Stack Developer | React.js | Node.js | Laravel</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Passionate about building web applications and solving real-world problems through code.
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 B.Tech in Computer Science Engineering.
+- 💻 Interested in Full Stack Web Development.
+- ⚛️ Working with React.js and modern JavaScript.
+- 🚀 Building applications using the MERN Stack.
+- 🛠️ Exploring PHP, Laravel and MySQL.
+- 📚 Continuously improving my development and problem-solving skills.
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend**
+
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Material UI
+- Tailwind CSS
+
+**Backend**
+
+- Node.js
+- Express.js
+- PHP
+- Laravel
+
+**Database**
+
+- MongoDB
+- MySQL
+
+**Tools**
+
+- Git
+- GitHub
+- VS Code
+- Postman
+
+---
+
+
+
+### 📫 Connect With Me
+
+- GitHub: [@anuragshukla18](https://github.com/anuragshukla18)
+- LinkedIn: [Add your LinkedIn URL here](#)
+
+---
+
+<p align="center">
+  <i>Building, Learning and Growing Every Day 🚀</i>
+</p>
