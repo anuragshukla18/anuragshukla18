@@ -57,7 +57,7 @@
 ### 📫 Connect With Me
 
 - GitHub: [@anuragshukla18](https://github.com/anuragshukla18)
-- LinkedIn: [Add your LinkedIn URL here](#)
+- LinkedIn: www.linkedin.com/in/anuragshukla7
 
 ---
 
